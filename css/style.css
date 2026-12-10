@@ -47,6 +47,7 @@ figure{margin:0}figcaption{font-size:.85rem;margin-top:.6rem}
 .quote{background:var(--pale);border-block:1px solid var(--line);text-align:center}
 .quote blockquote{max-width:700px;margin:0 auto 1.5rem;font:italic 1.45rem/1.6 var(--serif);color:var(--navy)}
 .quote p{font-size:.9rem;margin:0}
+.quote figure+figure{margin-top:3rem}
 
 .page-title{padding-block:3.5rem 0}
 .list-section{padding-block:2.5rem}
